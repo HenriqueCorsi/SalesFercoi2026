@@ -3727,5 +3727,16 @@
     "peso": 8213,
     "comissaoPct": 0.0075,
     "comissaoValor": 533.13
+  },
+  {
+    "id": 344,
+    "data": "2026-11-24",
+    "empresa": "Cadeiras Gennaro Ferrante Ltda",
+    "pedido": 468366,
+    "nf": 408731,
+    "valor": 9892.39,
+    "peso": 1430,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 74.19
   }
 ]
