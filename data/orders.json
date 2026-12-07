@@ -3738,5 +3738,82 @@
     "peso": 1430,
     "comissaoPct": 0.0075,
     "comissaoValor": 74.19
+  },
+  {
+    "id": 345,
+    "data": "2026-11-30",
+    "empresa": "Cadeiras Gennaro Ferrante Ltda",
+    "pedido": 469119,
+    "nf": 409210,
+    "valor": 6122.21,
+    "peso": 885,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 45.92
+  },
+  {
+    "id": 346,
+    "data": "2026-12-01",
+    "empresa": "Diffusa Metalurgica",
+    "pedido": 469125,
+    "nf": 409308,
+    "valor": 37827.91,
+    "peso": 5595,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 283.71
+  },
+  {
+    "id": 347,
+    "data": "2026-12-01",
+    "empresa": "Diffusa Metalurgica",
+    "pedido": 469143,
+    "nf": 409309,
+    "valor": 11524.26,
+    "peso": 1620,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 86.43
+  },
+  {
+    "id": 348,
+    "data": "2026-12-01",
+    "empresa": "Diffusa Metalurgica",
+    "pedido": 469187,
+    "nf": 409310,
+    "valor": 4994.75,
+    "peso": 577,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 37.46
+  },
+  {
+    "id": 349,
+    "data": "2026-12-02",
+    "empresa": "Heating Cooling Tecnologia",
+    "pedido": 460724,
+    "nf": 409414,
+    "valor": 50952.96,
+    "peso": 8130,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 382.15
+  },
+  {
+    "id": 350,
+    "data": "2026-12-02",
+    "empresa": "Heating Cooling Tecnologia",
+    "pedido": 460724,
+    "nf": 409437,
+    "valor": 221836.5,
+    "peso": 31695,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 1663.77
+  },
+  {
+    "id": 351,
+    "data": "2026-12-03",
+    "empresa": "Heating Cooling Tecnologia",
+    "pedido": 469151,
+    "nf": 409507,
+    "valor": 10513.13,
+    "peso": 1242,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 78.85
   }
 ]
