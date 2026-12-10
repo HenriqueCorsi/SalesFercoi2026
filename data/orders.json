@@ -3826,5 +3826,16 @@
     "peso": 4300,
     "comissaoPct": 0.0075,
     "comissaoValor": 246.38
+  },
+  {
+    "id": 353,
+    "data": "2026-12-08",
+    "empresa": "Metalurgica Fhoenix do Brasil",
+    "pedido": 469627,
+    "nf": 409814,
+    "valor": 7170.84,
+    "peso": 835,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 53.78
   }
 ]
