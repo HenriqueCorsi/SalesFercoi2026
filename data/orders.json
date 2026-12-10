@@ -3815,5 +3815,16 @@
     "peso": 1242,
     "comissaoPct": 0.0075,
     "comissaoValor": 78.85
+  },
+  {
+    "id": 352,
+    "data": "2026-12-08",
+    "empresa": "Diffusa Metalurgica",
+    "pedido": 469487,
+    "nf": 409773,
+    "valor": 32850.64,
+    "peso": 4300,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 246.38
   }
 ]
