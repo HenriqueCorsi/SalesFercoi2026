@@ -3837,5 +3837,16 @@
     "peso": 835,
     "comissaoPct": 0.0075,
     "comissaoValor": 53.78
+  },
+  {
+    "id": 354,
+    "data": "2026-12-14",
+    "empresa": "Mz Fluid Projetos e Equipamentos",
+    "pedido": 469714,
+    "nf": 410064,
+    "valor": 48995.03,
+    "peso": 6880,
+    "comissaoPct": 0.0075,
+    "comissaoValor": 367.46
   }
 ]
